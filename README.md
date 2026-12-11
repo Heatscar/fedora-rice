@@ -1,6 +1,6 @@
 # fedora-rice
 
-Rice de **Hyprland** con paleta **Tokyo Night** para **Fedora 44 Workstation**: mosaico automático de ventanas, barra en "islas", lanzador, notificaciones, terminal, pantalla de bloqueo y tema de apps a juego. Se instala con un solo script y convive con GNOME, que queda como sesión alternativa.
+Rice de **Hyprland** con paleta **Tokyo Night** para **Fedora 44 y 45 Workstation**: mosaico automático de ventanas, barra en "islas", lanzador, notificaciones, terminal, pantalla de bloqueo y tema de apps a juego. Se instala con un solo script y convive con GNOME, que queda como sesión alternativa.
 
 ![Escritorio con tres ventanas en mosaico: código, árbol de archivos y fastfetch](screenshots/escritorio.png)
 
@@ -12,7 +12,7 @@ Rice de **Hyprland** con paleta **Tokyo Night** para **Fedora 44 Workstation**: 
 
 | Componente | Programa |
 |---|---|
-| Compositor | Hyprland 0.56 (configuración en Lua) |
+| Compositor | Hyprland 0.57 (configuración en Lua) |
 | Barra | Waybar |
 | Lanzador, menú de energía, portapapeles | Rofi |
 | Terminal | Kitty |
@@ -28,11 +28,11 @@ Rice de **Hyprland** con paleta **Tokyo Night** para **Fedora 44 Workstation**: 
 
 ## Importante antes de instalar
 
-**Hyprland no viene de los repos oficiales de Fedora.** Fedora 44 no lo empaqueta, así que el instalador activa el COPR comunitario [`sdegler/hyprland`](https://copr.fedorainfracloud.org/coprs/sdegler/hyprland/), que es el Hyprland original compilado para Fedora junto con su ecosistema (hyprlock, hypridle, hyprpaper, etc.). Es un repositorio de terceros: quien lo mantiene no es Fedora ni el proyecto Hyprland.
+**Hyprland no viene de los repos oficiales de Fedora.** Fedora no lo empaqueta, así que el instalador activa el COPR comunitario [`sdegler/hyprland`](https://copr.fedorainfracloud.org/coprs/sdegler/hyprland/), que es el Hyprland original compilado para Fedora junto con su ecosistema (hyprlock, hypridle, hyprpaper, etc.). Es un repositorio de terceros: quien lo mantiene no es Fedora ni el proyecto Hyprland.
 
 **La configuración está en Lua, no en `hyprland.conf`.** Desde las versiones recientes Hyprland se configura con `~/.config/hypr/hyprland.lua`. Casi todas las guías y dotfiles antiguos usan la sintaxis `hyprland.conf` (`bind = SUPER, Q, killactive`), que no sirve aquí. La referencia válida es la [wiki oficial](https://wiki.hypr.land/Configuring/Start/).
 
-**Probado en:** Fedora 44 Workstation con GNOME 50, Hyprland 0.56.2, gráficos Intel Iris Xe (ThinkPad T14s Gen 2i), con un monitor externo. No está probado con NVIDIA ni en otras versiones de Fedora; el COPR debe tener paquetes para tu versión.
+**Probado en:** Fedora 45 Workstation con GNOME 51 (y antes en Fedora 44), Hyprland 0.57.2, gráficos Intel Iris Xe (ThinkPad T14s Gen 2i), con un monitor externo. No está probado con NVIDIA ni en otras versiones de Fedora; el COPR debe tener paquetes para tu versión.
 
 ## Instalación
 
